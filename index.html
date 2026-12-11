@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merge PDF - PDFalo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="main">
+<h1>PDFalo - Merge PDF</h1>
+<p>Choose two or more PDF files and join them into one PDF.</p>
+<div class="upload">
+<p>Select your PDF files</p>
+<input type="file" id="pdfFiles" accept=".pdf,application/pdf" multiple>
+</div>
+<ul id="fileList"></ul>
+<p id="message">No files selected.</p>
+<button id="mergeButton" disabled>Merge PDF files</button>
+<a id="downloadLink" download="merged.pdf" style="display:none;">Download merged PDF</a>
+<button id="resetButton">Start again</button>
+</div>
+<p color="yellow"><h1>How to use this Merge PDF</h1></p>
+<p><h4>Here is the step for it -</h4></p>
+<ul>
+    <li>First choose the Pdf's here in the box or drop (More than 2).</li>
+    <li>Then click merge pdf files</li>
+    <li>After that you pdf got merged and it is ready to download.</li>
+    <li>Now you can click download merged pdf and the pdf got started downloading.</li>
+</ul>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

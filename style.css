@@ -1,0 +1,80 @@
+body {
+font-family: cursive;
+background-color: black;
+margin: 0;
+padding: 30px;
+color: #000000;
+}
+.main {
+max-width: 650px;
+margin: 40px auto;
+padding: 25px;
+background: rgba(46, 139, 86, 0.614);
+border-radius: 10px;
+text-align: center;
+}
+h1 {
+color: #9b095c;
+}
+p {
+line-height: 2px;
+color: #ca25e0;
+}
+.upload {
+border: 2px dashed #03847b;
+padding: 25px;
+margin: 25px 0;
+border-radius: 8px;
+}
+input {
+max-width: 100%;
+}
+ul {
+padding: 0;
+list-style: none;
+}
+li {
+background: #07879e;
+padding: 12px;
+margin: 8px 0;
+border-radius: 6px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+button, #downloadLink {
+border: 0;
+background: #d8458e;
+color: white;
+padding: 11px 16px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 15px;
+margin: 5px;
+text-decoration: none;
+}
+button:disabled {
+background: #810d91;
+cursor: not-allowed;
+}
+.removeButton {
+background: #b50000;
+padding: 7px 10px;
+}
+#message {
+color: #237a25;
+}
+@media (max-width: 500px) {
+body {
+padding: 10px;
+}
+.main {
+margin: 15px auto;
+padding: 18px;
+}
+}
+h4 {
+    color:#d8458e;
+}
